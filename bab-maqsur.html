@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الْمَقْصُورُ وَالْمَنْقُوصُ وَالْمَمْدُودُ - Bab Maqshur, Manqush, Mamdud</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Canvas Confetti CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="screen-bg-plain bg-slate-950 text-white min-h-screen flex flex-col font-cairo overflow-x-hidden">
+
+    <!-- Header Navigation Bar -->
+    <header class="bg-slate-900/80 backdrop-blur-md border-b border-cyan-500/30 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <a href="qawaid.html" class="hud-btn px-3 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1 shadow-lg bg-slate-800 text-cyan-400 border border-cyan-500/30" title="Kembali ke Qawaid">
+                    ⬅️ <span class="hidden sm:inline">تَرَاجُعٌ</span>
+                </a>
+                <a href="index.html" class="hud-btn p-2.5 rounded-xl text-lg font-bold transition flex items-center justify-center shadow-lg bg-slate-800 border border-cyan-500/30" title="Ke Sampul Utama">
+                    🏠
+                </a>
+                <div class="mr-2">
+                    <h1 class="text-lg md:text-xl font-extrabold text-cyan-400 font-arabic">الْمَقْصُورُ وَالْمَنْقُوصُ وَالْمَمْدُودُ</h1>
+                    <p class="text-xs text-slate-400">الْقَوَاعِدُ - قَاعَة 87</p>
+                </div>
+            </div>
+
+            <!-- Tab Navigation (Materi vs Game) -->
+            <div class="flex bg-slate-800/80 p-1 rounded-xl border border-cyan-500/30">
+                <button id="btn-tab-materi" onclick="switchTab('materi')" class="px-4 py-2 rounded-lg text-xs md:text-sm font-bold transition bg-cyan-600 text-white shadow-md">
+                    📖 Materi
+                </button>
+                <button id="btn-tab-game" onclick="switchTab('game')" class="px-4 py-2 rounded-lg text-xs md:text-sm font-bold transition text-slate-300 hover:text-white">
+                    🎮 Game & Roda
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow w-full max-w-7xl mx-auto px-4 py-8 relative z-10">
+        
+        <!-- TAB 1: MATERI MAQSHUR, MANQUSH, MAMDUD -->
+        <div id="tab-materi" class="block space-y-6 font-arabic">
+            
+            <!-- Header Banner -->
+            <div class="bg-slate-900/90 border border-cyan-500/40 rounded-3xl p-6 md:p-8 shadow-2xl backdrop-blur-md">
+                <div class="flex items-center justify-between flex-wrap gap-2">
+                    <span class="bg-cyan-500/20 text-cyan-300 text-xs font-bold px-3 py-1 rounded-full border border-cyan-500/30">قواعد</span>
+                    <span class="bg-amber-500/20 text-amber-300 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">المستوى / متقدم ثانٍ</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-black text-cyan-400 mt-3 mb-2">الْمَقْصُورُ وَالْمَنْقُوصُ وَالْمَمْدُودُ</h2>
+                <p class="text-slate-300 text-base md:text-lg">
+                    أَقْسَامُ الاسْمِ الْمُعْرَبِ بِاعْتِبَارِ آخِرِهِ، وَأَحْكَامُ إِعْرَابِهِ وَتَثْنِيَتِهِ وَجَمْعِهِ جَمْعًا سَالِمًا.
+                </p>
+            </div>
+
+            <!-- BAGIAN 1: AL-ISM AL-MAQSHUR -->
+            <div class="bg-slate-900/90 border border-emerald-500/40 rounded-3xl p-6 md:p-8 shadow-xl space-y-4">
+                <div class="flex items-center justify-between flex-wrap gap-2 border-b border-emerald-500/30 pb-3">
+                    <h3 class="text-2xl md:text-3xl font-extrabold text-emerald-400">أَوَّلًا: الِاسْمُ الْمَقْصُورُ</h3>
+                    <span class="bg-emerald-500/20 text-emerald-300 text-xs px-3 py-1 rounded-full font-bold">آخِرُهُ أَلِفٌ لَازِمَةٌ</span>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-slate-950/70 p-4 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="text-emerald-300 font-bold">📌 التَّعْرِيفُ وَالْأَمْثِلَةُ:</div>
+                        <p class="text-slate-200">اسْمٌ مُعْرَبٌ آخِرُهُ أَلِفٌ لَازِمَةٌ مَفْتُوحٌ مَا قَبْلَهَا.</p>
+                        <div class="text-amber-300 font-bold">مِثْلُ: رِضًا - مَنًى - مُصْطَفًى - مَبْنًى</div>
+                        <div class="text-rose-400 text-sm pt-1 border-t border-slate-800">
+                            ⚠️ <strong>تَنْبِيهٌ:</strong> (هَذَا ✗ اسْمٌ مَبْنِيٌّ) - (إِلَى ✗ حَرْفٌ) - (قَضَى ✗ فِعْلٌ) لَيْسَتْ أَسْمَاءً مَقْصُورَةً.
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-950/70 p-4 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="text-emerald-300 font-bold">⚖️ إِعْرَابُهُ وَجَمْعُهُ جَمْعَ مُذَكَّرٍ سَالِمًا:</div>
+                        <p class="text-slate-200 text-sm">• <strong>الْإِعْرَابُ:</strong> يُعْرَبُ حَسَبَ مَوْقِعِهِ فِي الْجُمْلَةِ بِالْعَلَامَاتِ الْمُقَدَّرَةِ (ضَمَّة، فَتْحَة، كَسْرَة مُقَدَّرَة).</p>
+                        <p class="text-slate-200 text-sm">• <strong>جَمْعُ الْمُذَكَّرِ السَّالِمِ:</strong> حَذْفُ الْأَلِفِ وَفَتْحُ مَا قَبْلَهَا:</p>
+                        <div class="text-cyan-300 font-bold text-sm">مُصْطَفًى ➔ مُصْطَفَوْنَ - مُصْطَفَيْنَ</div>
+                        <div class="text-amber-200 text-xs italic">قَالَ تَعَالَى: ﴿وَإِنَّهُمْ عِنْدَنَا لَمِنَ الْمُصْطَفَيْنَ الْأَخْيَارِ﴾</div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-emerald-500/10 border border-emerald-500/30 p-4 rounded-2xl space-y-1.5">
+                        <div class="text-emerald-300 font-bold">١. إِذَا كَانَتِ الْأَلِفُ ثَالِثَةً: تُرَدُّ الْأَلِفُ لِأَصْلِهَا (و - ي)</div>
+                        <div class="text-sm text-slate-200">• رِضًا ➔ رِضْوَانِ - رِضْوَيْنِ / رِضَوَاتٌ</div>
+                        <div class="text-sm text-slate-200">• عَلَا ➔ عَلَوَانِ - عَلَوَيْنِ / عَلَوَاتٌ</div>
+                        <div class="text-sm text-slate-200">• مَنًى ➔ مَنْيَانِ - مَنْيَيْنِ / مَنِيَّاتٌ</div>
+                        <div class="text-sm text-slate-200">• فَتًى ➔ فَتَيَانِ - فَتَيَيْنِ / فَتَيَاتٌ</div>
+                    </div>
+
+                    <div class="bg-emerald-500/10 border border-emerald-500/30 p-4 rounded-2xl space-y-1.5">
+                        <div class="text-emerald-300 font-bold">٢. إِذَا كَانَتِ الْأَلِفُ أَكْثَرَ مِنْ ثَالِثَةٍ: تُقْلَبُ الْأَلِفُ إِلَى يَاءٍ</div>
+                        <div class="text-sm text-slate-200">• مُصْطَفًى ➔ مُصْطَفَيَانِ - مُصْطَفَيَيْنِ / مُصْطَفَيَاتٌ</div>
+                        <div class="text-sm text-slate-200">• مَبْنًى ➔ مَبْنَيَانِ - مَبْنَيَيْنِ / مَبْنِيَّاتٌ</div>
+                        <div class="text-sm text-slate-200">• مُعْطًى ➔ مُعْطَيَانِ - مُعْطَيَيْنِ / مُعْطَيَاتٌ</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BAGIAN 2: AL-ISM AL-MANQUSH -->
+            <div class="bg-slate-900/90 border border-cyan-500/40 rounded-3xl p-6 md:p-8 shadow-xl space-y-4">
+                <div class="flex items-center justify-between flex-wrap gap-2 border-b border-cyan-500/30 pb-3">
+                    <h3 class="text-2xl md:text-3xl font-extrabold text-cyan-400">ثَانِيًا: الِاسْمُ الْمَنْقُوصُ</h3>
+                    <span class="bg-cyan-500/20 text-cyan-300 text-xs px-3 py-1 rounded-full font-bold">آخِرُهُ يَاءٌ لَازِمَةٌ</span>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-slate-950/70 p-4 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="text-cyan-300 font-bold">📌 التَّعْرِيفُ وَالْأَمْثِلَةُ:</div>
+                        <p class="text-slate-200">اسْمٌ مُعْرَبٌ آخِرُهُ يَاءٌ لَازِمَةٌ مَكْسُورٌ مَا قَبْلَهَا.</p>
+                        <div class="text-amber-300 font-bold">مِثْلُ: الْقَاضِي - الدَّاعِي - السَّاعِي - الْمُدَّعِي</div>
+                        <div class="text-rose-400 text-sm pt-1 border-t border-slate-800">
+                            ⚠️ <strong>تَنْبِيهٌ:</strong> (فِي ✗ حَرْفٌ) - (يَشْتَرِي ✗ فِعْلٌ) - (الَّذِي ✗ اسْمٌ مَوْصُولٌ) - (عَرَبِيّ / مِصْرِيّ ✗ يَاءُ النَّسَبِ) لَيْسَتْ أَسْمَاءً مَنْقُوصَةً.
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-950/70 p-4 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="text-cyan-300 font-bold">✂️ مَتَى تُحْذَفُ يَاءُ الْمَنْقُوصِ وَمَتَى تَبْقَى؟</div>
+                        <p class="text-slate-200 text-sm">• <strong>تُحْذَفُ يَاؤُهُ:</strong> فِي حَالَةِ الرَّفْعِ وَالْجَرِّ إِذَا كَانَ <u>نَكِرَةً غَيْرَ مُضَافَةٍ</u>:</p>
+                        <div class="text-amber-300 text-sm font-bold">مِثْلُ: جَاءَ قَاضٍ (نكرة مرفوع) | سَلَّمْتُ عَلَى دَاعٍ لِلْخَيْرِ (نكرة مجرور)</div>
+                        <p class="text-slate-200 text-sm">• <strong>تَبْقَى يَاؤُهُ:</strong> فِي النَّصْبِ (رَأَيْتُ قَاضِيًا مُنْصِفًا) أَوْ إِذَا عُرِّفَ بِـ (ألْ) أَوْ أُضِيفَ.</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-cyan-500/10 border border-cyan-500/30 p-4 rounded-2xl space-y-1.5">
+                        <div class="text-cyan-300 font-bold">١. تَثْنِيَةُ الْمَنْقُوصِ وَجَمْعُهُ مُؤَنَّثًا سَالِمًا:</div>
+                        <div class="text-sm text-slate-200">• <strong>الْيَاءُ مَوْجُودَةٌ (لَا يَحْدُثُ تَغْيِيرٌ):</strong> الرَّامِي ➔ الرَّامِيَانِ - الرَّامِيَيْنِ - الرَّامِيَاتُ</div>
+                        <div class="text-sm text-slate-200">• <strong>الْيَاءُ مَحْذُوفَةٌ (تُرَدُّ الْيَاءُ الْمَحْذُوفَةُ):</strong> سَاعٍ ➔ سَاعِيَانِ - سَاعِيَيْنِ - سَاعِيَاتٌ</div>
+                    </div>
+
+                    <div class="bg-cyan-500/10 border border-cyan-500/30 p-4 rounded-2xl space-y-1.5">
+                        <div class="text-cyan-300 font-bold">٢. جَمْعُ الْمَنْقُوصِ جَمْعًا مُذَكَّرًا سَالِمًا:</div>
+                        <div class="text-sm text-slate-200">حَذْفُ الْيَاءِ مِنْهُ وَنَضَعُ (وَنَ - يِنَ):</div>
+                        <div class="text-sm text-amber-300 font-bold">• الشَّاكِي ➔ الشَّاكُونَ - الشَّاكِينَ</div>
+                        <div class="text-sm text-amber-300 font-bold">• الْمُدَّعِي ➔ الْمُدَّعُونَ - الْمُدَّعِينَ</div>
+                        <div class="text-sm text-amber-300 font-bold">• دَاعٍ ➔ دَاعُونَ - دَاعِينَ</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BAGIAN 3: AL-ISM AL-MAMDUD -->
+            <div class="bg-slate-900/90 border border-purple-500/40 rounded-3xl p-6 md:p-8 shadow-xl space-y-4">
+                <div class="flex items-center justify-between flex-wrap gap-2 border-b border-purple-500/30 pb-3">
+                    <h3 class="text-2xl md:text-3xl font-extrabold text-purple-400">ثَالِثًا: الِاسْمُ الْمَمْدُودُ</h3>
+                    <span class="bg-purple-500/20 text-purple-300 text-xs px-3 py-1 rounded-full font-bold">آخِرُهُ (اء)</span>
+                </div>
+
+                <div class="bg-slate-950/70 p-4 rounded-2xl border border-slate-800">
+                    <div class="text-purple-300 font-bold mb-1">📌 التَّعْرِيفُ وَالْأَمْثِلَةُ:</div>
+                    <p class="text-slate-200">اسْمٌ مُعْرَبٌ آخِرُهُ هَمْزَةٌ قَبْلَهَا أَلِفٌ زَائِدَةٌ (اء) يَسْبِقُ الْأَلِفَ حَرْفَانِ أَوْ أَكْثَرُ.</p>
+                    <div class="text-amber-300 font-bold mt-1">مِثْلُ: صَفَاءٌ - إِنْشَاءٌ - خَضْرَاءُ - بِنَاءٌ - صَحْرَاءُ</div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4">
+                    <!-- 1. Asliyyah -->
+                    <div class="bg-purple-500/10 border border-purple-500/30 p-4 rounded-2xl space-y-2">
+                        <span class="text-xs bg-purple-500/30 text-purple-200 px-3 py-1 rounded-full font-bold">(١) هَمْزَةٌ أَصْلِيَّةٌ</span>
+                        <p class="text-sm text-slate-200 font-bold">لَا يَحْدُثُ تَغْيِيرٌ عِنْدَ التَّثْنِيَةِ وَالْجَمْعِ (تَبْقَى الْهَمْزَةُ):</p>
+                        <div class="text-xs text-slate-300 space-y-1 bg-slate-950/60 p-3 rounded-xl">
+                            <div>• <strong>إِنْشَاءٌ:</strong> إِنْشَاءَانِ - إِنْشَاءَيْنِ - إِنْشَاءَاتٌ</div>
+                            <div>• <strong>قَرَّاءٌ:</strong> قَرَّاءَانِ - قَرَّاءَيْنِ - قَرَّاءُونَ - قَرَّاءِينَ</div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Zaidah -->
+                    <div class="bg-purple-500/10 border border-purple-500/30 p-4 rounded-2xl space-y-2">
+                        <span class="text-xs bg-purple-500/30 text-purple-200 px-3 py-1 rounded-full font-bold">(٢) هَمْزَةٌ زَائِدَةٌ لِلتَّأْنِيثِ</span>
+                        <p class="text-sm text-slate-200 font-bold">تُقْلَبُ الْهَمْزَةُ إِلَى وَاوٍ عِنْدَ التَّثْنِيَةِ وَالْجَمْعِ:</p>
+                        <div class="text-xs text-slate-300 space-y-1 bg-slate-950/60 p-3 rounded-xl">
+                            <div>• <strong>خَضْرَاءُ:</strong> خَضْرَاوَانِ - خَضْرَاوَيْنِ - خَضْرَاوَاتٌ</div>
+                            <div>• <strong>صَحْرَاءُ:</strong> صَحْرَاوَانِ - صَحْرَاوَيْنِ - صَحْرَاوَاتٌ</div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Munqalibah -->
+                    <div class="bg-purple-500/10 border border-purple-500/30 p-4 rounded-2xl space-y-2">
+                        <span class="text-xs bg-purple-500/30 text-purple-200 px-3 py-1 rounded-full font-bold">(٣) هَمْزَةٌ مُنْقَلِبَةٌ عَنْ أَصْلٍ (و - ي)</span>
+                        <p class="text-sm text-slate-200 font-bold">يَجُوزُ فِيهَا وَجْهَانِ: تَبْقَى الْهَمْزَةُ كَمَا هِيَ أَوْ تُقْلَبُ إِلَى وَاوٍ:</p>
+                        <div class="text-xs text-slate-300 space-y-1 bg-slate-950/60 p-3 rounded-xl">
+                            <div>• <strong>بِنَاءٌ (يَبْنِي):</strong> بِنَاءَانِ / بِنَاوَانِ - بِنَاءَاتٌ / بِنَاوَاتٌ</div>
+                            <div>• <strong>سَمَاءٌ (يَسْمُو):</strong> سَمَاءَانِ / سَمَاوَانِ - سَمَاءَاتٌ / سَمَاوَاتٌ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center py-4">
+                <button onclick="switchTab('game')" class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-lg px-8 py-3 rounded-2xl shadow-xl transition-all">
+                    🚀 Lanjut ke Game Kuis الْمَقْصُورُ وَالْمَنْقُوصُ وَالْمَمْدُودُ (30 Soal)
+                </button>
+            </div>
+        </div>
+
+        <!-- TAB 2: GAME KUIS & RODA ACAK -->
+        <div id="tab-game" class="hidden space-y-6">
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Roda Putar -->
+                <div class="lg:col-span-5 bg-slate-900/90 border border-cyan-500/40 rounded-3xl p-6 shadow-2xl backdrop-blur-md flex flex-col items-center">
+                    <div class="w-full flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-bold text-cyan-400 font-arabic">🎡 عَجَلَةُ الأَسْمَاءِ</h3>
+                        <button onclick="openNameModal()" class="text-xs bg-slate-800 hover:bg-slate-700 text-cyan-300 font-bold px-3 py-1.5 rounded-lg border border-cyan-500/30 font-arabic">✏️ Edit Nama</button>
+                    </div>
+
+                    <div class="relative my-4">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 z-20 w-0 h-0 border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent border-t-[25px] border-t-rose-500 drop-shadow-md"></div>
+                        <canvas id="wheelCanvas" width="320" height="320" class="max-w-full"></canvas>
+                        <button id="spinBtn" onclick="spinWheel()" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-full border-4 border-slate-900 shadow-2xl flex items-center justify-center text-sm font-arabic z-10">أَدِرْ</button>
+                    </div>
+
+                    <div class="bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs p-3 rounded-xl w-full text-center font-arabic">
+                        👈 Putar roda untuk memilih siswa yang menjawab!
+                    </div>
+                </div>
+
+                <!-- Area Kuis -->
+                <div class="lg:col-span-7 bg-slate-900/90 border border-cyan-500/40 rounded-3xl p-6 shadow-2xl backdrop-blur-md flex flex-col justify-between min-h-[500px]">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-4">
+                            <span class="bg-cyan-500/20 text-cyan-300 font-bold px-3 py-1 rounded-full text-xs font-arabic border border-cyan-500/30">
+                                السُّؤَالُ <span id="current-q-num">1</span> مِنْ <span id="total-q-num">30</span>
+                            </span>
+                            <div class="text-sm font-bold text-slate-300">Skor: <span id="score-val" class="text-emerald-400 text-base font-extrabold">0</span></div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-1.5 mb-6 justify-center" id="q-dots"></div>
+
+                        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-6 mb-6 text-center shadow-inner">
+                            <h3 id="question-text" class="text-2xl font-bold font-arabic text-cyan-200">Loading...</h3>
+                        </div>
+
+                        <div id="options-container" class="space-y-3 font-arabic text-lg"></div>
+
+                        <div id="explanation-box" class="hidden mt-4 p-4 rounded-xl text-sm border font-arabic"></div>
+                    </div>
+
+                    <div class="flex items-center justify-between border-t border-slate-800 pt-4 mt-6">
+                        <button id="prev-btn" onclick="prevQuestion()" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold rounded-xl disabled:opacity-40">السُّؤَالُ السَّابِقُ ⬅️</button>
+                        <button id="next-btn" onclick="nextQuestion()" class="px-5 py-2 bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold rounded-xl shadow-lg">➡️ السُّؤَالُ التَّالِي</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Pemenang Roda -->
+    <div id="winnerModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-900 rounded-3xl p-6 max-w-sm w-full text-center shadow-2xl border-2 border-amber-400">
+            <div class="w-16 h-16 bg-amber-400/20 text-amber-400 rounded-full flex items-center justify-center mx-auto mb-3 text-3xl border border-amber-400/40">🏆</div>
+            <p class="text-xs font-bold text-amber-400 font-arabic">الطَّالِبُ المُمَيَّزُ</p>
+            <h3 id="winnerName" class="text-3xl font-black text-white mb-2 font-arabic">--</h3>
+            <p class="text-slate-400 text-sm mb-6 font-arabic">تَفَضَّلْ بِالإِجَابَةِ عَنِ السُّؤَالِ! 🎉</p>
+            <div class="flex flex-col gap-2">
+                <button onclick="closeWinnerModal()" class="w-full bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-2.5 rounded-xl text-sm font-arabic">مُتَابَعَةٌ (Lanjutkan)</button>
+                <button onclick="removeSelectedStudent()" class="w-full bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 font-bold py-2 rounded-xl text-xs font-arabic border border-rose-500/40">🗑️ حَذْفُ الاسْمِ (Hapus Nama)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Edit Nama Siswa -->
+    <div id="nameModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-900 rounded-3xl p-6 max-w-md w-full shadow-2xl border border-cyan-500/40 font-arabic">
+            <h3 class="text-xl font-bold text-cyan-300 mb-2">تَعْدِيلُ أَسْمَاءِ الطُّلَّابِ</h3>
+            <p class="text-xs text-slate-400 mb-3 font-sans">Tulis satu nama per baris:</p>
+            <textarea id="namesInput" rows="6" class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-white text-sm mb-4 font-sans focus:outline-none focus:border-cyan-500"></textarea>
+            <div class="flex justify-end gap-2">
+                <button onclick="closeNameModal()" class="px-4 py-2 bg-slate-800 text-slate-400 text-xs font-bold rounded-xl">إِلْغَاءٌ</button>
+                <button onclick="saveNames()" class="px-5 py-2 bg-cyan-600 text-white text-xs font-bold rounded-xl">حَفِظَ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
